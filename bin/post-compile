@@ -1,0 +1,11 @@
+#!/bin/bash
+
+pwd && ls -rtlh
+
+#chmod 777 chrome-linux/chrome
+chmod 755 start.sh
+
+#echo "ldd chrome-linux/chrome test"
+#ldd chrome-linux/chrome
+
+fc-cache -fv

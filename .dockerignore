@@ -1,0 +1,15 @@
+.git
+.vscode
+.github
+lib
+node_modules
+npm-debug.log
+.env
+.env.*
+app_desc.yaml
+.fonts
+**/logs
+images
+run
+example.png
+versions/v1/*.png

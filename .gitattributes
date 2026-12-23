@@ -1,0 +1,2 @@
+lib/chrome filter=lfs diff=lfs merge=lfs -text
+lib/chrome/linux-737027/chrome-linux/chrome filter=lfs diff=lfs merge=lfs -text

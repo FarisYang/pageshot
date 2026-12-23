@@ -1,0 +1,8 @@
+#!/bin/bash
+
+# merge files and extract
+#cat pkgs/Linux_x64_756035_chrome-linux.tar.gz.a* | tar -zxf - -C ./
+#rm -rf pkgs
+
+echo "pre-compile"
+# npm i puppeteer -g --unsafe-perm
